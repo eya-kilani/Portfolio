@@ -593,3 +593,53 @@ if (stackCards.length && journeyNum && journeyFill) {
   window.addEventListener("scroll", updateJourneyTracker, { passive: true });
   updateJourneyTracker();
 }
+
+// My Skillset — Seamless Dual-Row Marquee & Category Filters
+const skillsMarqueeWrap = document.getElementById("skillsMarqueeWrap");
+const skillsFilteredGrid = document.getElementById("skillsFilteredGrid");
+const skillFilterBtns = document.querySelectorAll("[data-skill-filter]");
+
+if (skillsMarqueeWrap && skillsFilteredGrid) {
+  const originalSkillCards = Array.from(skillsMarqueeWrap.querySelectorAll(".skill-tile"));
+
+  // Clone each track group once for a pixel-exact seamless infinite loop
+  skillsMarqueeWrap.querySelectorAll(".skills-track").forEach((track) => {
+    const group = track.querySelector(".skills-group");
+    if (!group) return;
+    const clone = group.cloneNode(true);
+    clone.setAttribute("aria-hidden", "true");
+    track.appendChild(clone);
+  });
+
+  skillFilterBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const filter = btn.getAttribute("data-skill-filter");
+
+      skillFilterBtns.forEach((b) => {
+        const isActive = b === btn;
+        b.classList.toggle("active", isActive);
+        b.setAttribute("aria-selected", String(isActive));
+      });
+
+      if (filter === "all") {
+        skillsMarqueeWrap.hidden = false;
+        skillsFilteredGrid.hidden = true;
+        skillsFilteredGrid.innerHTML = "";
+        return;
+      }
+
+      skillsFilteredGrid.innerHTML = "";
+      const matches = originalSkillCards.filter(
+        (card) => card.getAttribute("data-skill-cat") === filter
+      );
+      matches.forEach((card, idx) => {
+        const copy = card.cloneNode(true);
+        copy.style.animationDelay = `${idx * 0.04}s`;
+        skillsFilteredGrid.appendChild(copy);
+      });
+
+      skillsMarqueeWrap.hidden = true;
+      skillsFilteredGrid.hidden = false;
+    });
+  });
+}
