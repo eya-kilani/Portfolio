@@ -299,12 +299,16 @@ a {
   overflow: hidden;
 }
 
+.hero .container {
+  width: min(1380px, 94%);
+}
+
 .hero-grid {
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: 3rem;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 2rem;
   align-items: center;
 }
 
@@ -429,7 +433,7 @@ body.loaded .hero-stagger {
 .hero-portrait-card {
   position: relative;
   width: 100%;
-  max-width: 560px;
+  max-width: 680px;
   aspect-ratio: 1289 / 1221;
   border-radius: 0;
   overflow: visible;
@@ -452,6 +456,8 @@ body.loaded .hero-stagger {
   left: 14px;
   right: 14px;
   bottom: 14px;
+  max-width: 440px;
+  margin-inline: auto;
   display: inline-flex;
   align-items: center;
   justify-content: center;
