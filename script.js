@@ -371,6 +371,7 @@ document.querySelectorAll("[data-carousel]").forEach((carousel) => {
 const certLightbox = document.getElementById("certLightbox");
 const lightboxImg = document.getElementById("lightboxImg");
 const lightboxVideo = document.getElementById("lightboxVideo");
+const lightboxYoutube = document.getElementById("lightboxYoutube");
 const lightboxCaption = document.getElementById("lightboxCaption");
 const lightboxClose = document.getElementById("lightboxClose");
 const lightboxPrev = document.getElementById("lightboxPrev");
@@ -402,15 +403,23 @@ if (certLightbox && lightboxImg && lightboxCaption) {
     }
   };
 
-  const closeLightbox = () => {
-    certLightbox.classList.remove("open");
-    certLightbox.setAttribute("aria-hidden", "true");
+  const resetLightboxMedia = () => {
     if (lightboxVideo) {
       lightboxVideo.pause();
       lightboxVideo.removeAttribute("src");
       lightboxVideo.load();
       lightboxVideo.style.display = "none";
     }
+    if (lightboxYoutube) {
+      lightboxYoutube.removeAttribute("src");
+      lightboxYoutube.style.display = "none";
+    }
+  };
+
+  const closeLightbox = () => {
+    certLightbox.classList.remove("open");
+    certLightbox.setAttribute("aria-hidden", "true");
+    resetLightboxMedia();
     lightboxImg.style.display = "block";
     gallerySlides = [];
     galleryCarousel = null;
@@ -419,10 +428,7 @@ if (certLightbox && lightboxImg && lightboxCaption) {
 
   document.querySelectorAll("[data-lightbox]").forEach((btn) => {
     btn.addEventListener("click", () => {
-      if (lightboxVideo) {
-        lightboxVideo.pause();
-        lightboxVideo.style.display = "none";
-      }
+      resetLightboxMedia();
       lightboxImg.style.display = "block";
 
       const parentCarousel = btn.closest("[data-carousel]");
@@ -451,6 +457,7 @@ if (certLightbox && lightboxImg && lightboxCaption) {
       gallerySlides = [];
       updateNavVisibility();
 
+      resetLightboxMedia();
       lightboxImg.style.display = "none";
       lightboxVideo.style.display = "block";
       lightboxVideo.src = trigger.getAttribute("data-lightbox-video");
@@ -465,6 +472,31 @@ if (certLightbox && lightboxImg && lightboxCaption) {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
         openVideo();
+      }
+    });
+  });
+
+  document.querySelectorAll("[data-lightbox-youtube]").forEach((trigger) => {
+    const openYoutube = () => {
+      if (!lightboxYoutube) return;
+      galleryCarousel = null;
+      gallerySlides = [];
+      updateNavVisibility();
+
+      resetLightboxMedia();
+      lightboxImg.style.display = "none";
+      lightboxYoutube.style.display = "block";
+      lightboxYoutube.src = trigger.getAttribute("data-lightbox-youtube");
+      lightboxCaption.textContent = trigger.getAttribute("data-caption") || "";
+      certLightbox.classList.add("open");
+      certLightbox.setAttribute("aria-hidden", "false");
+    };
+
+    trigger.addEventListener("click", openYoutube);
+    trigger.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        openYoutube();
       }
     });
   });

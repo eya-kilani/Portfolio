@@ -1074,6 +1074,42 @@ body.loaded .hero-stagger {
   background: var(--bg);
 }
 
+.repo-link-row {
+  margin-top: 0.95rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+}
+
+.repo-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg);
+  transition: border-color 0.25s ease, background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.repo-link-btn svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.repo-link-btn:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+  transform: translateY(-2px);
+}
+
 /* ==========================================================================
    5. WORK EXPERIENCE (Video 3-Column Card Grid)
    ========================================================================== */
@@ -1175,7 +1211,8 @@ body.loaded .hero-stagger {
   overflow: hidden;
 }
 
-.video-trigger video {
+.video-trigger video,
+.video-trigger img {
   pointer-events: none;
 }
 
@@ -1726,6 +1763,15 @@ body.loaded .hero-stagger {
 .lightbox-content video {
   max-height: 78vh;
   max-width: 100%;
+  border-radius: 14px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  background: #0e0f14;
+}
+
+.lightbox-content iframe {
+  width: min(880px, 90vw);
+  aspect-ratio: 16 / 9;
+  border: 0;
   border-radius: 14px;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
   background: #0e0f14;
