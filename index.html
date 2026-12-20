@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="beige">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eya Kilani — Computer Engineering Student</title>
+  <meta name="description" content="Portfolio of Eya Kilani — Computer Engineering Student at ISIMS Sfax. Java/JEE, Spring Boot, Laravel, Angular, Docker & Big Data." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+  <!-- Video-style Intro Splash Loader -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-grid-bg"></div>
+    <div class="loader-inner">
+      <div class="loader-kicker">W E L C O M E</div>
+      <div class="loader-brand">EYA<span class="accent">.</span></div>
+      <div class="loader-sub">• COMPUTER ENGINEERING STUDENT •</div>
+      <div class="loader-pill" id="loaderStatus">INITIALIZING...</div>
+    </div>
+  </div>
+
+  <!-- Top Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-brand">EYA<span class="accent">.</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Beige / Dark theme" title="Beige / Dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="#contact" class="btn-hire">Hire Me</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION (Exact Video Style: Left Typing Headline + Buttons + Socials | Right Sleek Display Frame with Portrait) -->
+    <section class="hero" id="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1 class="hero-headline hero-stagger" style="--i: 0">
+            Hi, I'm EYA,<br />
+            <span class="typing-wrap">
+              <span class="typing-text" id="typingText"></span><span class="cursor">|</span>
+            </span>
+          </h1>
+
+          <p class="hero-sub hero-stagger" style="--i: 1">
+            Computer Engineering student at ISIMS Sfax, passionate about software development — building scalable systems with Java/JEE, Spring Boot, Laravel, Angular, and Docker.
+          </p>
+
+          <div class="hero-actions hero-stagger" style="--i: 2">
+            <a href="#projects" class="btn btn-dark">
+              <span>View My Work</span>
+              <span class="btn-arrow">→</span>
+            </a>
+            <a href="#contact" class="btn btn-light">Contact Me</a>
+            <button type="button" class="btn btn-light" id="openCvBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span>View CV</span>
+            </button>
+          </div>
+
+          <div class="hero-socials hero-stagger" style="--i: 3">
+            <a href="https://github.com/eya-kilani" target="_blank" rel="noopener noreferrer" class="social-circle" title="GitHub" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+            <a href="mailto:eyakilani004@gmail.com" class="social-circle" title="Email: eyakilani004@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+            <button class="social-circle" data-copy="97-886-072" title="Phone: 97-886-072" aria-label="Copy phone number">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Clean Frameless Portrait -->
+        <div class="hero-right hero-stagger" style="--i: 2">
+          <div class="hero-portrait-card" id="heroTilt">
+            <img src="eya.png" alt="Portrait of Eya Kilani" class="display-portrait" />
+            <div class="display-status-pill">
+              <i class="dot-live"></i>
+              <span>Seeking Summer Internship • Big Data &amp; Software Dev</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero-scroll-btn" aria-label="Scroll down">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT SECTION ("Hello!" + Real 3D Flipping Hanging ID Badge on Left) -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <!-- Left: Hanging 3D ID Card -->
+        <div class="badge-stage reveal">
+          <div class="sparkle sp-1" aria-hidden="true">✦</div>
+          <div class="sparkle sp-2" aria-hidden="true">✦</div>
+
+          <div class="badge-pendulum">
+            <div class="lanyard-wrap" aria-hidden="true">
+              <div class="lanyard"></div>
+              <div class="lanyard-clip"></div>
+            </div>
+
+            <div class="id-card-3d" id="idCard3d" tabindex="0" role="button" aria-label="Flip ID card">
+              <div class="id-card-inner">
+                <!-- Front Face -->
+                <div class="id-face id-front">
+                  <div class="id-glare" aria-hidden="true"></div>
+                  <div class="id-slot" aria-hidden="true"></div>
+                  <div class="id-top-bar">
+                    <span>ISIMS • SFAX</span>
+                    <span>2026</span>
+                  </div>
+                  <div class="id-photo-box">
+                    <img src="eya.png" alt="Eya Kilani" />
+                  </div>
+                  <div class="id-name-block">
+                    <strong>EYA KILANI</strong>
+                    <span>COMPUTER ENGINEERING</span>
+                  </div>
+                  <div class="id-barcode" aria-hidden="true"></div>
+                </div>
+
+                <!-- Back Face -->
+                <div class="id-face id-back">
+                  <div class="id-glare" aria-hidden="true"></div>
+                  <div class="id-slot" aria-hidden="true"></div>
+                  <div class="id-top-bar">
+                    <span>QUICK FACTS</span>
+                    <span>↻</span>
+                  </div>
+                  <ul class="id-facts">
+                    <li><span>School</span><strong>ISIMS Sfax</strong></li>
+                    <li><span>Cycle</span><strong>Engineering (2026–Now)</strong></li>
+                    <li><span>Internships</span><strong>3 Summer Internships</strong></li>
+                    <li><span>Club</span><strong>Video Editor • ISC Club</strong></li>
+                    <li><span>Focus</span><strong>Big Data &amp; Software Dev</strong></li>
+                  </ul>
+                  <div class="id-back-sign">
+                    <span class="serif-italic">Eya.</span>
+                    <small>97-886-072</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span class="badge-hint">Hover or click card to flip ↻</span>
+        </div>
+
+        <!-- Right: Hello! & General Introduction -->
+        <div class="about-text reveal" style="--delay: 0.12s">
+          <h2 class="hello-title">Hello!</h2>
+          <p class="hello-lead">
+            Hi, my name is <strong>EYA KILANI</strong>. I'm a Computer Engineering student at ISIMS Sfax, passionate about software development.
+          </p>
+          <p class="hello-p">
+            I have hands-on experience in <strong>Java/JEE</strong>, <strong>Spring Boot</strong>, <strong>Laravel</strong>, <strong>Angular</strong>, <strong>XML/XSD</strong>, and <strong>Unity 3D</strong>, along with three summer internships and practical knowledge of containerization (<strong>Docker</strong>) and <strong>Git</strong>.
+          </p>
+          <p class="hello-p">
+            I am currently seeking a <strong>summer internship</strong> to deepen my skills in a professional environment in the fields of <strong>Big Data</strong> and <strong>software development</strong>.
+          </p>
+        </div>
+      </div>
+
+      <!-- Curved Wave Separator (like video) -->
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path d="M0,20 C360,85 1080,-10 1440,35 L1440,80 L0,80 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 3. MY SKILLSET (Video-style square bento tiles) -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-center-head reveal">
+          <span class="pill-tag">Technical Stack</span>
+          <h2 class="section-big-title">MY SKILLSET</h2>
+          <p class="section-center-sub">A comprehensive overview of my programming languages, frameworks, databases, DevOps tools, and engineering concepts.</p>
+        </div>
+
+        <div class="skill-tiles-grid">
+          <div class="skill-tile reveal" style="--delay: 0.02s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div><strong>HTML &amp; CSS</strong><span>WEB DEVELOPMENT</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.04s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17v-5"/><path d="M15 17v-2a2 2 0 0 0-2-2h-1"/></svg></div><strong>JAVASCRIPT / TS</strong><span>WEB DEVELOPMENT</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.06s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 21 6 19 17 12 22 5 17 3 6"/><polyline points="8.5 16 12 7 15.5 16"/><line x1="9.8" y1="13" x2="14.2" y2="13"/></svg></div><strong>ANGULAR</strong><span>WEB DEVELOPMENT</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.08s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg></div><strong>LEAFLET / PHP</strong><span>WEB DEVELOPMENT</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.10s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg></div><strong>JAVA 17</strong><span>JAVA &amp; JEE</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.12s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M4.93 4.93l2.83 2.83"/><circle cx="12" cy="14" r="7"/><path d="M12 10v4l2.5 2.5"/></svg></div><strong>SPRING BOOT 3</strong><span>JAVA &amp; JEE</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.14s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg></div><strong>EJB / RMI</strong><span>JAVA &amp; JEE</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.16s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 21 7 21 17 12 22 3 17 3 7"/><polyline points="7.5 10.5 12 13 16.5 10.5"/><line x1="12" y1="13" x2="12" y2="18.5"/></svg></div><strong>NODE.JS / EXPRESS</strong><span>BACKEND &amp; API</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.18s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5"/><path d="M12 12v9"/><path d="M12 12L4 7.5"/></svg></div><strong>LARAVEL</strong><span>BACKEND &amp; API</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.20s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><strong>REST API &amp; JWT</strong><span>BACKEND &amp; API</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.22s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg></div><strong>STRIPE / SWAGGER</strong><span>BACKEND &amp; API</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.24s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C9 7 6 10.5 6 14.5a6 6 0 0 0 12 0C18 10.5 15 7 12 2z"/><line x1="12" y1="11" x2="12" y2="21"/></svg></div><strong>MONGODB</strong><span>MONGOOSE &amp; TRANSACTIONS</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.26s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></div><strong>MYSQL</strong><span>DATABASES</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.28s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg></div><strong>GIT &amp; GITHUB</strong><span>BRANCHES • PR • REMOTES</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.30s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><strong>DOCKER &amp; SAIL</strong><span>DOCKER COMPOSE • NGINX</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.32s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg></div><strong>CI/CD &amp; TESTS</strong><span>GH ACTIONS • GITLAB CI • MAVEN • VITEST</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.34s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="13" x2="15.01" y2="13"/><line x1="18" y1="11" x2="18.01" y2="11"/><rect x="2" y="6" width="20" height="12" rx="4"/></svg></div><strong>UNITY 3D &amp; C#</strong><span>3D &amp; GAMING</span><i class="tile-bar"></i></div>
+          <div class="skill-tile reveal" style="--delay: 0.36s"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div><strong>ALGORITHMICS</strong><span>METHODS &amp; TOOLS</span><i class="tile-bar"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED PROJECTS ("Work that speaks for itself" — numbered 01-05 cards with screenshot placeholders) -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-left-head reveal">
+          <span class="pill-tag">Featured Projects</span>
+          <h2 class="section-serif-title">Work that speaks for itself</h2>
+          <p class="section-left-sub">Academic projects built with clean architecture, containerization, and real-world tooling.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 01 OliveConnect -->
+          <article class="proj-card reveal" style="--delay: 0.05s">
+            <div class="proj-media">
+              <div class="video-trigger" role="button" tabindex="0" data-lightbox-video="Demo_OliveConnect.mp4" data-caption="OliveConnect Platform — Demo Video" aria-label="Watch OliveConnect demo video">
+                <video class="proj-video" src="Demo_OliveConnect.mp4#t=0.5" preload="metadata" muted playsinline></video>
+                <div class="video-play-overlay">
+                  <span class="video-play-btn">▶</span>
+                  <span class="video-play-label">Click to watch</span>
+                </div>
+              </div>
+              <span class="proj-num">01</span>
+            </div>
+            <div class="proj-body">
+              <div class="proj-cat">FULL-STACK &amp; DEVOPS</div>
+              <h3>OliveConnect</h3>
+              <p>Olive harvest management platform: secure REST API (JWT, 6 user roles, e-mail verification) with Spring Boot 3 &amp; MongoDB (multi-document transactions), Angular + Leaflet interactive orchard mapping, Docker/Nginx, Maven/Vitest tests, and Swagger/Postman docs.</p>
+              <div class="proj-tags">
+                <span>JAVA 17</span><span>SPRING BOOT 3</span><span>MONGODB</span><span>ANGULAR</span><span>TYPESCRIPT</span><span>LEAFLET</span><span>DOCKER</span><span>NGINX</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 E-Learning -->
+          <article class="proj-card reveal" style="--delay: 0.1s">
+            <div class="proj-media">
+              <div class="media-carousel" data-carousel>
+                <div class="carousel-track">
+                  <img src="Classroom-style E-Learning Application/01-login-desktop.png" alt="E-Learning Classroom — Login" class="carousel-slide active" data-lightbox="Classroom-style E-Learning Application/01-login-desktop.png" data-caption="Classroom E-Learning — Login" />
+                  <img src="Classroom-style E-Learning Application/02-dashboard-desktop.png" alt="E-Learning Classroom — Dashboard" class="carousel-slide" data-lightbox="Classroom-style E-Learning Application/02-dashboard-desktop.png" data-caption="Classroom E-Learning — Dashboard" loading="lazy" />
+                  <img src="Classroom-style E-Learning Application/03-courses-desktop.png" alt="E-Learning Classroom — Courses" class="carousel-slide" data-lightbox="Classroom-style E-Learning Application/03-courses-desktop.png" data-caption="Classroom E-Learning — Courses" loading="lazy" />
+                  <img src="Classroom-style E-Learning Application/04-course-flux-desktop.png" alt="E-Learning Classroom — Course Stream" class="carousel-slide" data-lightbox="Classroom-style E-Learning Application/04-course-flux-desktop.png" data-caption="Classroom E-Learning — Course Stream" loading="lazy" />
+                  <img src="Classroom-style E-Learning Application/05-course-travaux-desktop.png" alt="E-Learning Classroom — Classwork" class="carousel-slide" data-lightbox="Classroom-style E-Learning Application/05-course-travaux-desktop.png" data-caption="Classroom E-Learning — Classwork &amp; Assignments" loading="lazy" />
+                  <img src="Classroom-style E-Learning Application/06-catalog-desktop.png" alt="E-Learning Classroom — Catalog" class="carousel-slide" data-lightbox="Classroom-style E-Learning Application/06-catalog-desktop.png" data-caption="Classroom E-Learning — Course Catalog" loading="lazy" />
+                  <img src="Classroom-style E-Learning Application/07-calendar-desktop.png" alt="E-Learning Classroom — Calendar" class="carousel-slide" data-lightbox="Classroom-style E-Learning Application/07-calendar-desktop.png" data-caption="Classroom E-Learning — Calendar" loading="lazy" />
+                  <img src="Classroom-style E-Learning Application/08-profile-desktop.png" alt="E-Learning Classroom — Profile" class="carousel-slide" data-lightbox="Classroom-style E-Learning Application/08-profile-desktop.png" data-caption="Classroom E-Learning — Profile" loading="lazy" />
+                </div>
+                <button type="button" class="carousel-btn carousel-prev" aria-label="Previous screenshot">‹</button>
+                <button type="button" class="carousel-btn carousel-next" aria-label="Next screenshot">›</button>
+                <div class="carousel-badge"><span class="carousel-counter">1 / 8</span> · Click to zoom</div>
+              </div>
+              <span class="proj-num">02</span>
+            </div>
+            <div class="proj-body">
+              <div class="proj-cat">WEB PLATFORM</div>
+              <h3>Classroom-style E-Learning Application</h3>
+              <p>Development of an online learning platform inspired by Classroom for managing courses, assignments, and student collaboration.</p>
+              <div class="proj-tags">
+                <span>WEB</span><span>E-LEARNING</span><span>DATABASE</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 Medical Practice Management -->
+          <article class="proj-card reveal" style="--delay: 0.15s">
+            <div class="proj-body">
+              <span class="proj-num proj-num-inline">03</span>
+              <div class="proj-cat">DISTRIBUTED JEE ARCHITECTURE</div>
+              <h3>Medical Practice Management</h3>
+              <p>Real-time medical appointment management with thin clients and a centralized server. Full management of patients, practitioners, and schedules via a distributed EJB/RMI architecture.</p>
+              <div class="proj-tags">
+                <span>JAVA JEE</span><span>EJB</span><span>RMI</span><span>REAL-TIME</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 Connected City -->
+          <article class="proj-card reveal" style="--delay: 0.2s">
+            <div class="proj-body">
+              <span class="proj-num proj-num-inline">04</span>
+              <div class="proj-cat">WEB &amp; XML/XSD</div>
+              <h3>Technical Interventions – Connected City</h3>
+              <p>Multi-user web platform with geolocated equipment, automatic scheduling, REST/XML API with XSD schema validation, and database-to-XML synchronization.</p>
+              <div class="proj-tags">
+                <span>REST / XML</span><span>XSD VALIDATION</span><span>GEOLOCATION</span><span>DB-XML SYNC</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 Escape Game -->
+          <article class="proj-card reveal" style="--delay: 0.25s">
+            <div class="proj-media">
+              <!-- Replace placeholder with: <img src="captures/escape-game.png" alt="Escape Game 3D" class="proj-img" /> -->
+              <div class="proj-placeholder">
+                <div class="placeholder-shimmer"></div>
+                <span class="ph-badge">Demo Coming Soon</span>
+                <strong>3D Escape Game</strong>
+              </div>
+              <span class="proj-num">05</span>
+            </div>
+            <div class="proj-body">
+              <div class="proj-cat">3D &amp; GAMING</div>
+              <h3>3D Game – Escape Game</h3>
+              <p>3D environment modeling, interactive puzzle design, and complete game logic programmed in C# with Unity 3D.</p>
+              <div class="proj-tags">
+                <span>UNITY 3D</span><span>C#</span><span>GAME DESIGN</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. WORK EXPERIENCE (Video 3-Column Card Style + Image spaces for last 2 internships) -->
+    <section class="section exp-section" id="experience">
+      <div class="container">
+        <div class="section-center-head reveal">
+          <span class="pill-tag">Internships</span>
+          <h2 class="section-big-title">WORK EXPERIENCE</h2>
+          <p class="section-center-sub">Hands-on experience across three summer internships building full-stack platforms, APIs, and containerized environments.</p>
+        </div>
+
+        <div class="exp-cards-grid">
+          <article class="exp-card reveal" style="--delay: 0.05s">
+            <div class="exp-card-top">
+              <span>2026</span>
+              <span>CLOVER</span>
+            </div>
+
+            <!-- Video pour le stage 2026 (Clover) -->
+            <div class="exp-media">
+              <div class="video-trigger" role="button" tabindex="0" data-lightbox-video="1st Year Engineering Cycle.mp4" data-caption="Summer Internship (Clover) — 1st Year Engineering Cycle" aria-label="Watch 1st Year Engineering Cycle demo video">
+                <video class="exp-video" src="1st Year Engineering Cycle.mp4#t=0.5" preload="metadata" muted playsinline></video>
+                <div class="video-play-overlay">
+                  <span class="video-play-btn">▶</span>
+                  <span class="video-play-label">Click to watch</span>
+                </div>
+              </div>
+            </div>
+
+            <h3>Summer Internship – 1st Year Engineering Cycle</h3>
+            <div class="exp-role-sub">LARAVEL &amp; DOCKER ENGINEER</div>
+
+            <div class="exp-sub-label">KEY ACHIEVEMENTS:</div>
+            <ul class="exp-list">
+              <li>Developed the Clover platform for project, license, and billing (Stripe) management with an admin back-office in Laravel.</li>
+              <li>Containerized the runtime environment (PHP, MySQL, Nginx, Node) with Docker via Laravel Sail — zero local setup required.</li>
+            </ul>
+
+            <div class="exp-tech-block">
+              <div class="exp-sub-label">TECHNOLOGIES:</div>
+              <div class="proj-tags">
+                <span>Laravel</span><span>Stripe</span><span>Docker</span><span>Laravel Sail</span><span>MySQL</span><span>Nginx</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="exp-card reveal" style="--delay: 0.12s">
+            <div class="exp-card-top">
+              <span>2025</span>
+              <span>BACKEND API</span>
+            </div>
+
+            <!-- Captures pour le stage 2025 -->
+            <div class="exp-media">
+              <div class="media-carousel" data-carousel>
+                <div class="carousel-track">
+                  <img src="2nd Year CPI/01-clients.jpg" alt="2nd Year CPI — Clients" class="carousel-slide active" data-lightbox="2nd Year CPI/01-clients.jpg" data-caption="2nd Year CPI Internship — Clients List" />
+                  <img src="2nd Year CPI/02-fiche-client-infos.jpg" alt="2nd Year CPI — Client Info" class="carousel-slide" data-lightbox="2nd Year CPI/02-fiche-client-infos.jpg" data-caption="2nd Year CPI Internship — Client Details" loading="lazy" />
+                  <img src="2nd Year CPI/03-fiche-client-notes.jpg" alt="2nd Year CPI — Client Notes" class="carousel-slide" data-lightbox="2nd Year CPI/03-fiche-client-notes.jpg" data-caption="2nd Year CPI Internship — Client Notes" loading="lazy" />
+                  <img src="2nd Year CPI/04-tickets.jpg" alt="2nd Year CPI — Tickets" class="carousel-slide" data-lightbox="2nd Year CPI/04-tickets.jpg" data-caption="2nd Year CPI Internship — Tickets" loading="lazy" />
+                  <img src="2nd Year CPI/05-societes.jpg" alt="2nd Year CPI — Companies" class="carousel-slide" data-lightbox="2nd Year CPI/05-societes.jpg" data-caption="2nd Year CPI Internship — Companies" loading="lazy" />
+                  <img src="2nd Year CPI/06-fiche-societe.jpg" alt="2nd Year CPI — Company Details" class="carousel-slide" data-lightbox="2nd Year CPI/06-fiche-societe.jpg" data-caption="2nd Year CPI Internship — Company Details" loading="lazy" />
+                </div>
+                <button type="button" class="carousel-btn carousel-prev" aria-label="Previous screenshot">‹</button>
+                <button type="button" class="carousel-btn carousel-next" aria-label="Next screenshot">›</button>
+                <div class="carousel-badge"><span class="carousel-counter">1 / 6</span> · Click to zoom</div>
+              </div>
+            </div>
+
+            <h3>Worker Internship – 2nd Year CPI</h3>
+            <div class="exp-role-sub">NODE.JS &amp; MONGODB</div>
+
+            <div class="exp-sub-label">KEY ACHIEVEMENTS:</div>
+            <ul class="exp-list">
+              <li>Built a REST API with API-key authentication, role management, and a MongoDB/Mongoose database.</li>
+              <li>Multi-module architecture: file management (Multer), e-mail sending (Nodemailer), and scheduled tasks (node-cron).</li>
+            </ul>
+
+            <div class="exp-tech-block">
+              <div class="exp-sub-label">TECHNOLOGIES:</div>
+              <div class="proj-tags">
+                <span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Mongoose</span><span>Multer</span><span>Nodemailer</span><span>node-cron</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="exp-card reveal" style="--delay: 0.19s">
+            <div class="exp-card-top">
+              <span>2024</span>
+              <span>MOBILE &amp; DESKTOP</span>
+            </div>
+            <h3>Worker Internship – 1st Year CPI</h3>
+            <div class="exp-role-sub">REAL-TIME APPLICATION</div>
+
+            <div class="exp-sub-label">KEY ACHIEVEMENTS:</div>
+            <ul class="exp-list">
+              <li>Developed a real-time grade management and scheduling application.</li>
+              <li>Implemented push notifications on Android Studio alongside a desktop version.</li>
+            </ul>
+
+            <div class="exp-tech-block">
+              <div class="exp-sub-label">TECHNOLOGIES:</div>
+              <div class="proj-tags">
+                <span>Android Studio</span><span>Desktop</span><span>Real-Time</span><span>Push Notifications</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. BEYOND CODE — STICKY STACKED CHAPTERS (Video Style + Live Counter) -->
+    <section class="section journey-section" id="journey">
+      <div class="container">
+        <div class="section-center-head reveal">
+          <span class="pill-tag">My Journey</span>
+          <h2 class="section-serif-title">Beyond Code</h2>
+          <p class="section-center-sub">A look at my academic foundation, club leadership, languages, and engineering goals beyond code itself.</p>
+        </div>
+
+        <div class="journey-layout">
+          <div class="stack-cards-wrap">
+            <article class="stack-card" data-chapter="01" style="--top: 96px">
+              <div class="stack-card-head">
+                <div>
+                  <span class="stack-count">01 / 06</span>
+                  <span class="stack-chapter">CHAPTER 01</span>
+                </div>
+                <span class="stack-badge">EDUCATION</span>
+              </div>
+              <div class="stack-body">
+                <div>
+                  <h3>Computer Engineering Cycle</h3>
+                  <p class="stack-meta">ISIMS — Institute of Computer Science and Multimedia • 2026 – Present</p>
+                  <p>Advancing software engineering, distributed systems (Java/JEE, Spring Boot), containerization with Docker, and Big Data architectures.</p>
+                  <div class="proj-tags">
+                    <span>ISIMS Sfax</span><span>Software Engineering</span><span>Cloud &amp; Big Data</span>
+                  </div>
+                  <a href="#projects" class="stack-link">EXPLORE PROJECTS →</a>
+                </div>
+                <div class="stack-geo" aria-hidden="true">△</div>
+              </div>
+            </article>
+
+            <article class="stack-card" data-chapter="02" style="--top: 114px">
+              <div class="stack-card-head">
+                <div>
+                  <span class="stack-count">02 / 06</span>
+                  <span class="stack-chapter">CHAPTER 02</span>
+                </div>
+                <span class="stack-badge">FOUNDATION</span>
+              </div>
+              <div class="stack-body">
+                <div>
+                  <h3>Preparatory Cycle (CPI) &amp; Math Bac</h3>
+                  <p class="stack-meta">ISIMS Sfax (2024 – 2026) • Baccalaureate in Mathematics (2023)</p>
+                  <p>Built a strong analytical foundation in mathematics, algorithmics, problem solving, data structures, and databases.</p>
+                  <div class="proj-tags">
+                    <span>CPI ISIMS</span><span>Algorithmics</span><span>Mathematics</span>
+                  </div>
+                  <a href="#skills" class="stack-link">VIEW SKILLSET →</a>
+                </div>
+                <div class="stack-geo" aria-hidden="true">◈</div>
+              </div>
+            </article>
+
+            <article class="stack-card" data-chapter="03" style="--top: 132px">
+              <div class="stack-card-head">
+                <div>
+                  <span class="stack-count">03 / 06</span>
+                  <span class="stack-chapter">CHAPTER 03</span>
+                </div>
+                <span class="stack-badge">CLUB ACTIVITIES</span>
+              </div>
+              <div class="stack-body">
+                <div>
+                  <h3>Board Member (Video Editor)</h3>
+                  <p class="stack-meta">ISC Club — ISIMS Sfax</p>
+                  <p>Combining technical engineering with visual storytelling — producing event edits, creative media, and communication assets for the club.</p>
+                  <div class="proj-tags">
+                    <span>ISC Club</span><span>Video Editing</span><span>Visual Media</span>
+                  </div>
+                  <a href="#skills" class="stack-link">EXPLORE SKILLS →</a>
+                </div>
+                <div class="stack-geo" aria-hidden="true">▦</div>
+              </div>
+            </article>
+
+            <article class="stack-card" data-chapter="04" style="--top: 150px">
+              <div class="stack-card-head">
+                <div>
+                  <span class="stack-count">04 / 06</span>
+                  <span class="stack-chapter">CHAPTER 04</span>
+                </div>
+                <span class="stack-badge">COMPETITIONS</span>
+              </div>
+              <div class="stack-body">
+                <div>
+                  <h3>Competitive Programming &amp; Challenges</h3>
+                  <p class="stack-meta">ISIMS CPC (Shinobi 2.0) • IEEEXtreme 17.0 (Team Kilarou)</p>
+                  <p>Sharpening algorithmic speed, problem solving under pressure, and collaborative coding in regional and global programming contests.</p>
+                  <div class="proj-tags">
+                    <span>ISIMS CPC</span><span>IEEEXtreme 17.0</span><span>Algorithmics</span>
+                  </div>
+                  <a href="#certifications" class="stack-link">VIEW CERTIFICATES →</a>
+                </div>
+                <div class="stack-geo" aria-hidden="true">✦</div>
+              </div>
+            </article>
+
+            <article class="stack-card" data-chapter="05" style="--top: 168px">
+              <div class="stack-card-head">
+                <div>
+                  <span class="stack-count">05 / 06</span>
+                  <span class="stack-chapter">CHAPTER 05</span>
+                </div>
+                <span class="stack-badge">LANGUAGES</span>
+              </div>
+              <div class="stack-body">
+                <div>
+                  <h3>Multilingual Communication</h3>
+                  <p class="stack-meta">Global &amp; Cross-Team Readiness</p>
+                  <p>Communicating naturally across international technical environments and documentation.</p>
+                  <div class="proj-tags">
+                    <span>Arabic (Native)</span><span>English (Professional)</span><span>French (Intermediate)</span><span>German (A1)</span>
+                  </div>
+                </div>
+                <div class="stack-geo" aria-hidden="true">◎</div>
+              </div>
+            </article>
+
+            <article class="stack-card" data-chapter="06" style="--top: 186px">
+              <div class="stack-card-head">
+                <div>
+                  <span class="stack-count">06 / 06</span>
+                  <span class="stack-chapter">CHAPTER 06</span>
+                </div>
+                <span class="stack-badge">CAREER GOAL</span>
+              </div>
+              <div class="stack-body">
+                <div>
+                  <h3>Always Learning &amp; Big Data</h3>
+                  <p class="stack-meta">Summer Internship Objective</p>
+                  <p>Continuously exploring software engineering, Docker/CI-CD, and data technologies — seeking a summer internship in Big Data and software development.</p>
+                  <div class="proj-tags">
+                    <span>Big Data</span><span>Software Development</span><span>Docker &amp; Git</span>
+                  </div>
+                  <a href="#contact" class="stack-link">LET'S CONNECT →</a>
+                </div>
+                <div class="stack-geo" aria-hidden="true">✕</div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Sticky Side Counter (like video) -->
+          <aside class="journey-tracker" aria-label="Journey progress">
+            <div class="tracker-num" id="journeyNum">01 <span>/ 06</span></div>
+            <div class="tracker-label">JOURNEY</div>
+            <div class="tracker-rail"><div class="tracker-fill" id="journeyFill"></div></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATIONS & COMPETITIONS (CPC & IEEE) -->
+    <section class="section certs-section" id="certifications">
+      <div class="container">
+        <div class="section-center-head reveal">
+          <span class="pill-tag">Certifications &amp; Competitions</span>
+          <h2 class="section-serif-title">Competitive Programming &amp; Club Honors</h2>
+          <p class="section-center-sub">Verified participation certificates from ISIMS CPC and IEEE global programming competitions. Click any certificate to inspect it in full view.</p>
+        </div>
+
+        <div class="certs-grid">
+          <article class="cert-card reveal" style="--delay: 0.05s">
+            <button class="cert-frame" data-lightbox="certificates/cert-shinobi-cpc.jpg" data-caption="The Shinobi 2.0 Competitive Programming Competition — ISIMS CPC (12 April 2026)" aria-label="View Shinobi 2.0 ISIMS CPC Certificate">
+              <img src="certificates/cert-shinobi-cpc.jpg" alt="Participation Certificate — The Shinobi 2.0 Competitive Programming Competition (ISIMS CPC)" />
+              <span class="cert-zoom-pill">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                View Full Certificate
+              </span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="cert-org">ISIMS CPC</span>
+                <span class="cert-date">12 APRIL 2026</span>
+              </div>
+              <h3>The Shinobi 2.0 — Competitive Programming Competition</h3>
+              <p>Participation Certificate presented to <strong>Eya Kilani</strong> for successfully completing The Shinobi 2.0 Competitive Programming Competition organized by ISIMS CPC.</p>
+              <div class="proj-tags">
+                <span>Algorithmics</span><span>Problem Solving</span><span>ISIMS CPC</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="cert-card reveal" style="--delay: 0.14s">
+            <button class="cert-frame" data-lightbox="certificates/cert-ieeextreme.jpg" data-caption="IEEEXtreme 17.0 Programming Competition — Team Kilarou (29 October 2023)" aria-label="View IEEEXtreme 17.0 Certificate">
+              <img src="certificates/cert-ieeextreme.jpg" alt="Certificate of Participation — IEEEXtreme 17.0 Programming Competition" />
+              <span class="cert-zoom-pill">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                View Full Certificate
+              </span>
+            </button>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="cert-org">IEEE</span>
+                <span class="cert-date">29 OCTOBER 2023</span>
+              </div>
+              <h3>IEEEXtreme 17.0 — Global Programming Competition</h3>
+              <p>Certificate of Participation presented to <strong>Eya Kilani</strong> (Team <strong>Kilarou</strong>) for participating in the IEEEXtreme 17.0 24-hour programming competition hosting +17,000 participants worldwide.</p>
+              <div class="proj-tags">
+                <span>IEEE</span><span>24h Hackathon</span><span>Team Kilarou</span><span>+17,000 Participants</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT SECTION (Video style: Left headline + info | Right interactive message card) -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-left reveal">
+          <span class="eyebrow-tag">LET'S CONNECT</span>
+          <h2 class="contact-title">Let's build<br />something<br />meaningful.</h2>
+          <p class="contact-desc">
+            Seeking a summer internship in Big Data and software development. Feel free to reach out!
+          </p>
+
+          <div class="contact-info-list">
+            <div class="contact-status"><i class="dot-live"></i> EYA KILANI / AVAILABLE FOR SUMMER INTERNSHIP</div>
+            <div class="contact-quick-btns">
+              <button class="contact-pill-btn" data-copy="eyakilani004@gmail.com">
+                <span class="contact-pill-label">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+                  eyakilani004@gmail.com
+                </span>
+                <small>Copy</small>
+              </button>
+              <button class="contact-pill-btn" data-copy="97-886-072">
+                <span class="contact-pill-label">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  97-886-072
+                </span>
+                <small>Copy</small>
+              </button>
+              <a href="https://github.com/eya-kilani" target="_blank" rel="noopener noreferrer" class="contact-pill-btn">
+                <span class="contact-pill-label">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  GitHub
+                </span>
+                <small>Open ↗</small>
+              </a>
+            </div>
+            <div class="copy-toast" id="copyToast" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="contact-form-card reveal" style="--delay: 0.12s">
+          <span class="eyebrow-tag">START A CONVERSATION</span>
+          <h3>Tell me about your opportunity.</h3>
+          <p class="form-sub">Fill in the details below to send a message directly to my inbox.</p>
+
+          <form id="contactForm" class="contact-form" action="https://formspree.io/f/xoewngpr" method="POST">
+            <input type="hidden" name="_subject" value="New Portfolio Message — Eya Kilani" />
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+
+            <div class="form-row">
+              <label>
+                <span>First name</span>
+                <input type="text" id="firstName" name="firstName" placeholder="Recruiter" required />
+              </label>
+              <label>
+                <span>Last name</span>
+                <input type="text" id="lastName" name="lastName" placeholder="Name" required />
+              </label>
+            </div>
+            <label>
+              <span>Email</span>
+              <input type="email" id="senderEmail" name="email" placeholder="you@company.com" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea id="messageText" name="message" rows="4" placeholder="Tell me about your team or summer internship..." required></textarea>
+            </label>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            <div class="form-footer">
+              <small>● DELIVERS DIRECTLY TO MY INBOX</small>
+              <button type="submit" class="btn-send" id="submitBtn">SEND MESSAGE →</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo-box">E</span>
+        <div>
+          <strong>EYA KILANI</strong>
+          <span>COMPUTER ENGINEERING STUDENT</span>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/eya-kilani" target="_blank" rel="noopener noreferrer">GITHUB</a>
+        <a href="mailto:eyakilani004@gmail.com">EMAIL</a>
+        <a href="#hero">BACK TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Media & Certificate Lightbox Modal -->
+  <div class="cert-lightbox" id="certLightbox" aria-hidden="true" role="dialog" aria-label="Media preview">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">✕</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="Media Preview" />
+      <video id="lightboxVideo" controls playsinline style="display: none;"></video>
+      <p id="lightboxCaption"></p>
+    </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">›</button>
+  </div>
+
+  <!-- CV Preview & Download Modal -->
+  <div class="cv-modal" id="cvModal" aria-hidden="true" role="dialog" aria-label="CV Eya Kilani Preview">
+    <div class="cv-modal-shell">
+      <div class="cv-modal-bar">
+        <div class="cv-modal-title">
+          <strong>CV_Eya_Kilani_EN.docx</strong>
+          <span>Preview &amp; Download</span>
+        </div>
+        <div class="cv-modal-actions">
+          <a href="CV_Eya_Kilani_EN.docx" download="CV_Eya_Kilani_EN.docx" class="cv-download-btn">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download CV
+          </a>
+          <button type="button" class="cv-close-btn" id="cvModalClose" aria-label="Close CV preview">✕</button>
+        </div>
+      </div>
+
+      <div class="cv-modal-scroll">
+        <article class="cv-sheet">
+          <header class="cv-sheet-head">
+            <h2>EYA KILANI</h2>
+            <p class="cv-sheet-role">Computer Engineering Student – ISIMS Sfax</p>
+            <p class="cv-sheet-meta">eyakilani004@gmail.com | 97-886-072 | github.com/eya-kilani</p>
+          </header>
+
+          <section class="cv-sec">
+            <h3>GENERAL INTRODUCTION</h3>
+            <p>Computer Engineering student at ISIMS Sfax, passionate about software development. Hands-on experience in Java/JEE, Spring Boot, Laravel, Angular, XML/XSD and Unity 3D, along with three summer internships, and practical knowledge of containerization (Docker) and Git. Seeking a summer internship to deepen my skills in a professional environment in the fields of Big Data and software development.</p>
+          </section>
+
+          <section class="cv-sec">
+            <h3>EDUCATION</h3>
+            <div class="cv-row"><strong>Computer Engineering Cycle – ISIMS, Institute of Computer Science and Multimedia</strong><span>2026 – Present</span></div>
+            <div class="cv-row"><strong>Integrated Preparatory Cycle (CPI) – ISIMS, Institute of Computer Science and Multimedia</strong><span>2024 – 2026</span></div>
+            <div class="cv-row"><strong>Baccalaureate in Mathematics</strong><span>2023</span></div>
+          </section>
+
+          <section class="cv-sec">
+            <h3>TECHNICAL SKILLS</h3>
+            <ul class="cv-list">
+              <li><strong>Web Development:</strong> HTML, CSS, JavaScript, TypeScript, Angular, Leaflet, PHP</li>
+              <li><strong>Java &amp; JEE:</strong> Java 17, Spring Boot 3, EJB, RMI</li>
+              <li><strong>Backend &amp; API:</strong> Node.js, Express.js, Laravel, REST API, JWT, Stripe, Swagger / Postman</li>
+              <li><strong>Databases:</strong> MongoDB (Mongoose, multi-document transactions), MySQL</li>
+              <li><strong>DevOps &amp; Tools:</strong> Git (branching, merging, pull requests, remote repositories), GitHub, Docker, Docker Compose, Laravel Sail, Nginx, GitHub Actions, GitLab CI, Maven, Vitest</li>
+              <li><strong>3D &amp; Gaming:</strong> Unity 3D, C#</li>
+              <li><strong>Methods &amp; Tools:</strong> Algorithmics, problem solving, time management</li>
+              <li><strong>Languages:</strong> Arabic (native), English (professional), French (intermediate), German (A1)</li>
+            </ul>
+          </section>
+
+          <section class="cv-sec">
+            <h3>ACADEMIC PROJECTS</h3>
+            <div class="cv-item">
+              <strong>OliveConnect – Olive Harvest Management Platform</strong>
+              <p class="cv-stack">Stack: Java 17, Spring Boot 3, MongoDB, Angular, TypeScript, Leaflet, Docker, Nginx</p>
+              <ul class="cv-list">
+                <li>Design and development of a secure REST API (JWT, 6 user roles, e-mail verification) with Spring Boot 3 and MongoDB (multi-document transactions)</li>
+                <li>Development of an Angular web interface with interactive mapping (Leaflet) for orchard and collection-round tracking</li>
+                <li>Containerization of the application (Docker / Docker Compose, Nginx), automated testing (Maven, Vitest) and API documentation (Swagger / Postman)</li>
+              </ul>
+            </div>
+            <div class="cv-item">
+              <strong>Medical Practice Management – Distributed JEE Architecture (EJB/RMI)</strong>
+              <ul class="cv-list">
+                <li>Real-time medical appointment management with thin clients and a centralized server</li>
+                <li>Management of patients, practitioners and schedules via a distributed architecture EJB/RMI</li>
+              </ul>
+            </div>
+            <div class="cv-item">
+              <strong>Technical Interventions Management – Connected City</strong>
+              <ul class="cv-list">
+                <li>Multi-user web platform with geolocated equipment</li>
+                <li>Automatic scheduling, REST/XML API with XSD validation and DB-XML synchronization</li>
+              </ul>
+            </div>
+            <div class="cv-item">
+              <strong>3D Game – Escape Game (Unity)</strong>
+              <ul class="cv-list">
+                <li>3D environment modeling, puzzle design and game logic in C#</li>
+              </ul>
+            </div>
+            <div class="cv-item">
+              <strong>Classroom-style E-Learning Application</strong>
+              <ul class="cv-list">
+                <li>Development of an online learning platform</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="cv-sec">
+            <h3>INTERNSHIPS &amp; PROFESSIONAL EXPERIENCE</h3>
+            <div class="cv-item">
+              <div class="cv-row"><strong>Summer Internship – 1st Year Engineering Cycle – Clover</strong><span>2026</span></div>
+              <ul class="cv-list">
+                <li>Development of the Clover platform, a solution for project, license and billing (Stripe) management with an administrator back-office, built with Laravel</li>
+                <li>Containerization of the runtime environment (PHP, MySQL, Nginx, Node) with Docker via Laravel Sail: no local installation of PHP, Composer, Node.js or MySQL required</li>
+              </ul>
+            </div>
+            <div class="cv-item">
+              <div class="cv-row"><strong>Worker Internship – 2nd Year CPI</strong><span>2025</span></div>
+              <ul class="cv-list">
+                <li>Development of a REST API with API-key authentication, role management and a MongoDB/Mongoose database</li>
+                <li>Multi-module architecture: file management (Multer), e-mail sending (Nodemailer), scheduled tasks (node-cron)</li>
+              </ul>
+            </div>
+            <div class="cv-item">
+              <div class="cv-row"><strong>Worker Internship – 1st Year CPI</strong><span>2024</span></div>
+              <ul class="cv-list">
+                <li>Development of a real-time grade management and scheduling application</li>
+                <li>Push notifications on Android Studio and a desktop version</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="cv-sec">
+            <h3>CLUB ACTIVITIES</h3>
+            <p><strong>Board Member (Video Editor)</strong> – ISC Club, ISIMS Sfax</p>
+          </section>
+
+          <section class="cv-sec">
+            <h3>SOFT SKILLS</h3>
+            <p>Communication • Teamwork • Adaptability • Problem solving • Autonomy</p>
+          </section>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
