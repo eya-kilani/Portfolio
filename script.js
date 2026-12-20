@@ -16,7 +16,7 @@ themeToggle.addEventListener("click", () => {
 const pageLoader = document.getElementById("pageLoader");
 const loaderStatus = document.getElementById("loaderStatus");
 
-window.addEventListener("DOMContentLoaded", () => {
+const initLoader = () => {
   if (!pageLoader) {
     document.body.classList.remove("is-loading");
     document.body.classList.add("loaded");
@@ -32,7 +32,13 @@ window.addEventListener("DOMContentLoaded", () => {
     document.body.classList.remove("is-loading");
     document.body.classList.add("loaded");
   }, 1250);
-});
+};
+
+if (document.readyState === "loading") {
+  window.addEventListener("DOMContentLoaded", initLoader);
+} else {
+  initLoader();
+}
 
 // 3D ID Badge Flip on Click / Keyboard
 const idCard3d = document.getElementById("idCard3d");
